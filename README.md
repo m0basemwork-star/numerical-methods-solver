@@ -21,7 +21,7 @@ A clean, zero-dependency Python desktop application with a graphical user interf
 
 ## How to Run
 ```bash
-git clone https://github.com/YOUR_USERNAME/numerical-methods-solver.git
+git clone https://github.com/m0basemwork-star/numerical-methods-solver.git
 cd numerical-methods-solver
 python app.py
 ```
